@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Приглашение на свадьбу Данилы и Александры" />
+  <title>Свадебный Вестник — Данила &amp; Александра</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="paper-overlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <span class="site-header__title">Свадебный Вестник</span>
+      <a class="site-header__rsvp" href="#rsvp">Подтвердить присутствие</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Обложка -->
+    <section class="section section--cover" id="cover">
+      <div class="cover__masthead">
+        <p class="cover__label rule rule--double">Приглашение на свадьбу <span class="cover__date-short">25 июля 2026</span></p>
+        <h1 class="cover__paper-title">Свадебный Вестник</h1>
+        <p class="cover__headline">Данила &amp; Александра<br />приглашают вас разделить<br />с нами этот день</p>
+        <p class="cover__tagline">Главная свадьба года</p>
+      </div>
+      <div class="cover__photos">
+        <figure class="cover__photo cover__photo--large">
+          <img src="images/cover-1.jpg" alt="" width="800" height="1000" loading="eager" />
+        </figure>
+        <div class="cover__photos-row">
+          <figure class="cover__photo">
+            <img src="images/cover-2.jpg" alt="" width="600" height="400" loading="lazy" />
+          </figure>
+          <figure class="cover__photo">
+            <img src="images/cover-3.jpg" alt="" width="600" height="400" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Обращение -->
+    <section class="section section--invitation" id="invitation">
+      <div class="section__inner">
+        <h2 class="section__title">Дорогие друзья!</h2>
+        <div class="rule"></div>
+        <p class="section__text">
+          Это официальное приглашение на нашу свадьбу! Мы очень хотим видеть вас в этот день рядом с нами.
+          Ваше присутствие сделает праздник по-настоящему тёплым и незабываемым.
+        </p>
+        <div class="calendar-block" aria-hidden="true">
+          <p class="calendar-block__month">Июль</p>
+          <div class="calendar-grid">
+            <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+            <span class="muted">29</span><span class="muted">30</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+            <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+            <span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
+            <span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span class="calendar-grid__day--heart" title="25 июля">25</span><span>26</span>
+            <span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span class="muted">1</span><span class="muted">2</span>
+          </div>
+        </div>
+        <div class="rule rule--thick"></div>
+        <p class="datetime-highlight">25 июля 2026</p>
+        <p class="datetime-highlight datetime-highlight--time">12:00</p>
+      </div>
+    </section>
+
+    <!-- 3. Место -->
+    <section class="section section--venue section--olive" id="venue">
+      <div class="section__inner">
+        <h2 class="section__title section__title--on-dark">Место проведения</h2>
+        <div class="rule rule--inverse"></div>
+        <p class="section__text section__text--on-dark">
+          Мы ждём вас по адресу: <strong>Истринский р-н, д.&nbsp;Ленино, ул.&nbsp;Полевая, 161</strong>.
+          Добраться можно на такси, общественном транспорте или на своём автомобиле — парковка предусмотрена.
+        </p>
+        <a class="btn btn--secondary" href="https://yandex.ru/maps" target="_blank" rel="noopener noreferrer">Как добраться</a>
+        <figure class="venue__photo">
+          <img src="images/venue.jpg" alt="Место проведения" width="900" height="560" loading="lazy" />
+        </figure>
+        <div class="map-wrap">
+          <!-- Замените src на виджет с точкой площадки из конструктора Яндекс/Google -->
+          <iframe
+            title="Карта (временная область, уточните координаты)"
+            class="map-frame"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=36.78%2C55.91%2C36.96%2C56.02&amp;layer=mapnik"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <p class="map-hint">
+            Уточните карту: вставьте код с
+            <a href="https://yandex.ru/map-constructor/" target="_blank" rel="noopener noreferrer">Яндекс</a>
+            или Google в атрибут <code>src</code>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Тайминг -->
+    <section class="section section--schedule" id="schedule">
+      <div class="section__inner">
+        <h2 class="section__title">Тайминг</h2>
+        <div class="rule"></div>
+        <ul class="schedule">
+          <li class="schedule__row">
+            <span class="schedule__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M6 18h8l2 4 2-4h8M4 22h24"/></svg>
+            </span>
+            <span class="schedule__label">Сбор гостей</span>
+            <span class="schedule__time">12:00</span>
+          </li>
+          <li class="schedule__row">
+            <span class="schedule__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect x="8" y="14" width="16" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"/><path fill="none" stroke="currentColor" stroke-width="1.2" d="M16 10v4M12 14l4-4 4 4"/></svg>
+            </span>
+            <span class="schedule__label">Церемония регистрации</span>
+            <span class="schedule__time">12:30</span>
+          </li>
+          <li class="schedule__row">
+            <span class="schedule__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect x="6" y="14" width="20" height="8" fill="none" stroke="currentColor" stroke-width="1.2"/><path fill="none" stroke="currentColor" stroke-width="1.2" d="M10 14V10h4M18 14V10h4"/></svg>
+            </span>
+            <span class="schedule__label">Банкет</span>
+            <span class="schedule__time">13:30</span>
+          </li>
+          <li class="schedule__row">
+            <span class="schedule__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M6 20h20l-2-8H8l-2 8zM10 12l2-6h8l2 6"/></svg>
+            </span>
+            <span class="schedule__label">Завершение вечера</span>
+            <span class="schedule__time">23:00</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Дресс-код -->
+    <section class="section section--dress" id="dress">
+      <div class="section__inner">
+        <h2 class="section__title">Дресс-код</h2>
+        <div class="rule"></div>
+        <p class="section__text">
+          Мы готовимся к нашему незабываемому дню! Поддержите нас улыбками и красивыми нарядами в палитре мероприятия.
+        </p>
+        <div class="palette" aria-label="Палитра">
+          <span class="palette__swatch" style="--c: #1a1a1a"></span>
+          <span class="palette__swatch" style="--c: #6b2d3c"></span>
+          <span class="palette__swatch" style="--c: #c4b59d"></span>
+          <span class="palette__swatch" style="--c: #1e2a38"></span>
+        </div>
+
+        <div class="slider" data-slider>
+          <h3 class="slider__heading">Девушки</h3>
+          <div class="slider__nav">
+            <button type="button" class="slider__btn" data-prev aria-label="Предыдущее фото">←</button>
+            <button type="button" class="slider__btn" data-next aria-label="Следующее фото">→</button>
+          </div>
+          <div class="slider__viewport">
+            <ul class="slider__track" data-slider-track>
+              <li><img src="images/dress-w-1.jpg" alt="Пример образа" loading="lazy" /></li>
+              <li><img src="images/dress-w-2.jpg" alt="" loading="lazy" /></li>
+              <li><img src="images/dress-w-3.jpg" alt="" loading="lazy" /></li>
+            </ul>
+          </div>
+          <p class="slider__counter"><span data-slider-current>1</span> / <span data-slider-total>3</span></p>
+        </div>
+
+        <div class="slider slider--men" data-slider>
+          <h3 class="slider__heading">Мужчины</h3>
+          <div class="slider__nav">
+            <button type="button" class="slider__btn" data-prev aria-label="Предыдущее фото">←</button>
+            <button type="button" class="slider__btn" data-next aria-label="Следующее фото">→</button>
+          </div>
+          <div class="slider__viewport">
+            <ul class="slider__track" data-slider-track>
+              <li><img src="images/dress-m-1.jpg" alt="Пример образа" loading="lazy" /></li>
+              <li><img src="images/dress-m-2.jpg" alt="" loading="lazy" /></li>
+            </ul>
+          </div>
+          <p class="slider__counter"><span data-slider-current>1</span> / <span data-slider-total>2</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Таймер -->
+    <section class="section section--countdown" id="countdown">
+      <div class="countdown__bg">
+        <img src="images/countdown-bg.jpg" alt="" width="1200" height="800" loading="lazy" />
+      </div>
+      <div class="section__inner countdown__content">
+        <h2 class="section__title section__title--on-dark">До свадьбы осталось</h2>
+        <div class="timer" data-deadline="2026-07-25T12:00:00+03:00">
+          <div class="timer__unit">
+            <span class="timer__num" data-days>—</span>
+            <span class="timer__label">дней</span>
+          </div>
+          <div class="timer__unit">
+            <span class="timer__num" data-hours>—</span>
+            <span class="timer__label">часов</span>
+          </div>
+          <div class="timer__unit">
+            <span class="timer__num" data-minutes>—</span>
+            <span class="timer__label">минут</span>
+          </div>
+          <div class="timer__unit">
+            <span class="timer__num" data-seconds>—</span>
+            <span class="timer__label">секунд</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Пожелания -->
+    <section class="section section--wishes" id="wishes">
+      <div class="section__inner">
+        <h2 class="section__title">Пожелания</h2>
+        <div class="rule"></div>
+        <div class="wishes-slider" data-wishes>
+          <blockquote class="wishes-slider__quote" data-wishes-text>
+            Мы будем благодарны, если вы воздержитесь от традиционного «Горько!» — поцелуй не заказывают, он случается сам собой.
+          </blockquote>
+          <div class="wishes-slider__nav">
+            <button type="button" data-wishes-prev aria-label="Предыдущее">←</button>
+            <span><span data-wishes-current>1</span> / <span data-wishes-total>3</span></span>
+            <button type="button" data-wishes-next aria-label="Следующее">→</button>
+          </div>
+        </div>
+        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Список подарков</a>
+      </div>
+    </section>
+
+    <!-- 8. Контакты -->
+    <section class="section section--contacts section--olive" id="contacts">
+      <div class="section__inner">
+        <h2 class="section__title section__title--on-dark">Контакты</h2>
+        <div class="rule rule--inverse"></div>
+        <p class="section__text section__text--on-dark">
+          По всем вопросам, связанным с мероприятием, вы можете обратиться к нашему организатору:
+        </p>
+        <p class="contacts__name">Кристина</p>
+        <a class="btn btn--secondary" href="https://t.me/" target="_blank" rel="noopener noreferrer">Связаться</a>
+      </div>
+    </section>
+
+    <!-- 9. RSVP -->
+    <section class="section section--rsvp" id="rsvp">
+      <div class="section__inner">
+        <h2 class="section__title">Анкета гостя</h2>
+        <div class="rule"></div>
+        <p class="section__text">
+          Пожалуйста, подтвердите своё присутствие до <strong>15 июля 2026</strong>.
+        </p>
+        <form class="rsvp-form" id="guest-form">
+          <label class="rsvp-form__field">
+            <span>ФИО</span>
+            <input type="text" name="fullname" required autocomplete="name" placeholder="Иванова Анна Сергеевна" />
+          </label>
+          <fieldset class="rsvp-form__fieldset">
+            <legend>Присутствие</legend>
+            <label><input type="radio" name="attendance" value="yes" required /> С радостью приду</label>
+            <label><input type="radio" name="attendance" value="no" /> К сожалению, не смогу</label>
+            <label><input type="radio" name="attendance" value="maybe" /> Сообщу позже</label>
+          </fieldset>
+          <label class="rsvp-form__field">
+            <span>Предпочтения по напиткам</span>
+            <select name="alcohol">
+              <option value="">Выберите вариант</option>
+              <option value="wine">Вино</option>
+              <option value="strong">Крепкие напитки</option>
+              <option value="beer">Пиво / сидр</option>
+              <option value="nonalcohol">Безалкогольные напитки</option>
+              <option value="any">Без предпочтений</option>
+            </select>
+          </label>
+          <label class="rsvp-form__field">
+            <span>Комментарий (необязательно)</span>
+            <textarea name="comment" rows="3" placeholder="Аллергии, особые пожелания…"></textarea>
+          </label>
+          <button class="btn btn--wide" type="submit">Подтвердить</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 10. Чат -->
+    <section class="section section--chat" id="chat">
+      <div class="section__inner section__inner--tight">
+        <h2 class="section__title">Чат гостей</h2>
+        <div class="rule"></div>
+        <p class="section__text">Общайтесь с другими гостями и задавайте вопросы в общем чате.</p>
+        <a class="btn btn--wide" href="https://t.me/" target="_blank" rel="noopener noreferrer">Перейти в чат</a>
+      </div>
+    </section>
+
+    <!-- Финал -->
+    <section class="section section--footer section--olive" id="goodbye">
+      <div class="section__inner">
+        <h2 class="section__title section__title--on-dark">До скорой встречи!</h2>
+        <div class="rule rule--inverse"></div>
+        <p class="footer__sub">С любовью</p>
+        <p class="footer__names">Данила &amp; Александра</p>
+        <figure class="footer__photo">
+          <img src="images/footer.jpg" alt="" width="800" height="1000" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <a class="sticky-rsvp" href="#rsvp">Подтвердить присутствие</a>
+
+  <div class="music-widget">
+    <audio id="bg-audio" loop preload="metadata" playsinline>
+      <source src="audio/music.mp3" type="audio/mpeg" />
+    </audio>
+    <button type="button" class="music-widget__btn" id="music-toggle" aria-pressed="false" aria-label="Включить музыку">
+      ♪
+    </button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
